@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showbiz - Sık Sorulan Sorular</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #2c3e50 0%, #1a1a2e 50%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: right;
+            padding: 20px 0 40px;
+        }
+
+        .back-link {
+            color: #ffd700;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .back-link:hover {
+            opacity: 0.8;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .faq-question {
+            padding: 18px 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+
+        .faq-question h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #fff;
+            margin: 0;
+        }
+
+        .faq-icon {
+            width: 28px;
+            height: 28px;
+            background: #ffd700;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #000;
+            flex-shrink: 0;
+            margin-left: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .faq-answer-content {
+            padding: 0 20px 20px 20px;
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .faq-question h3 {
+                font-size: 14px;
+            }
+
+            .faq-answer-content {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <a href="#" class="back-link">Ana Sayfa</a>
+        </header>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz'e Kimler Kayıt Olabilir?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Showbiz Cast Ajans Platformuna Oynunluk, Modellik, Solistlik, Müzisyenler, Showmenlik,
+                        Dansçılar, Dublörlük ve Hertürlü Sahne sanatlarıysanlar ve yapmak isteyen yeni yetenekler
+                        başvuru yapabilir. Bebeğiniz, Çocuğunuz, Kendiniz, Dahiler, Dedeler, her yaştan herkes başvuru
+                        yapabilir. Ayrıca Pati'li dostlarınızda Pef Castnmza kayıt yapabilirsiniz. Kurumsal (Film Yapım
+                        Şirketl-Reklam Ajansi-Prodüksiyon şirketi-Cast ve Model Ajanlar-Menjerlik şirketl) olarak da
+                        kayıt abilirsiniz.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz Nasıl Tipler Arıyor?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Böyle bir sınırlama yoktur. Hayatın içinden her türlü tipe ihtiyaç vardır. Filmler, Reklamlar
+                        gerçek hayatın yansımasıdır. Tip, Yaş, Kilo sınırlaması yoktur. Model arayaısı içinde
+                        modellığinin gira sıra fotomodel ve oyuncu olarak da değerlencirebiliyoruz. Ayrıca Pati'li
+                        dostlarınızda Pef Castnmza kayıt yapabilirsiniz.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz'e Pet Cast (Evcil Hayvan) Kayıt Nasıl Yapılır?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Showbiz Cast Ajana Platformuna kayıt sadece www.showbiz.tr web sitesi ve Showbiz uygulaması
+                        üzerinden yapılabilir. Ana sayfaya gelerek Kayıt Of tıklayın, Sonra Pet Cast tıklayına ve açılan
+                        formu eksiksiz doldurumız, profil fotoğrafınız yükleyip ve kaydınızı tamamlayan. Pet Cast kayıt
+                        yapmak tamamen ücretsizdir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz'e Kurumsal Kayıt Nasıl Yapılır?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Showbiz Cast Ajans Platformuna kayıt sadece www.showbiz.tr web sitesi ve Showbiz uygulaması
+                        özeminden yapılabilir. Ana sayfaya gelerek Kayıt Of tıklayın, Sonra Kurumsal tıklayına ve açılan
+                        formu eksiksiz doldurumız, şirket logonuzu yükleyip ve kaydınızı tamamlayan. Kurumsal kayıt
+                        yapmak öcretsizdir. Ekstra profesyonel özellikler kullanabilmek için Paket satın almanız
+                        gerekmektedir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz Profilini Nasıl Oluşturmalıyım?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Öncelikle emin olmalısınız ki: her türlü üyernel görüntülenmesine açık olan sayfalarda iletişim
+                        ve kişisel bilgilerimiz kesinlikle yayınlanmayacaktır. Bu bilgiler bizim ve Proje sahiplerinin
+                        sizinle iletiş geçmeşin gereklidir. Bireysel, Pet ve Kurumsal profi sayfanı oluştururken en çok
+                        ihtiyaç duvulan ya da istenen bilgilerden oluşturduğuz. Profil sayfalarııda bulunan bilgilerine
+                        kadar eksiksiz doldurusanız sizm avantıjınıza olacaktır.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz Profilime Nasıl Fotoğraflar ve Videolar Yüklemeliyin?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Resimlerinizin kalitesi, çeşitliliği ve yaratıcılığı sizin teklif alma, firmanlar tarafından
+                        seçilme şansınız artıracacaktır. Bu nedenle amatörce çektiğiniz fotoğrafıar yerine, daha iyi
+                        fotoğraflar kullanmanız şiddetle tavsiye ederiz. Profesyonal fotoğraf çekimleri olmasa da
+                        fotoğraf ve videoların kalitesi, çeşitliği ve yaratıcılık sizim teklif alma, firmalar tarafından
+                        seçilme şansınız arıtıracacaktır. Profil sayfannıızda videolarınızı ekleyebilirsiniz. Bu durumda
+                        videolarma prof sayfinızda herkes görebilir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz'de Teklif Ne anlama Geliyor?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Profilindeki Teklifler alanında teklif aldığınızı görmeniz size bir iş teklifi geldiği
+                        arularmına gelir. Bu bir: Reklam filmi oyunculuğu, Sinema filmi oyunculuğu, Dizi film
+                        oyunculuğu, Tanıtım filmi oyunculuğu, Tv programı, Defile, Meda çokimi, Show programı, Vb. bir
+                        teklif olabilir. Bir den fazla (2—3—4—) reklamlar görüyorsanız, her biri başka bir teklifi
+                        temsil etmektedir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Showbiz'in Cast Ajansları Farkı Nedir?</h3>
+                    <div class="faq-icon">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Showbiz, Dünya'nın tek ve en büyük Cast Ajans Platformudur l. Tamamen online çalışır. Dünya'nın
+                        her yerinden Film Yapım Şirketleri, Reklam Ajanslan ve Yetenekier ortak bir platfomıda
+                        buluştuğur. Hiç kimse den komisyon almaz ve Manuel çalışmaz. Yapım şirketleri istedikleri
+                        Yeteneğe Teklif göndererek iletişim kurabilir. Yetenekte projelere Başvuru yapabilir.
+                        Istediğiniz zaman profilnizi güncelleyebilir, yeni video ve fotoğraflar paylaşabilirsiniz.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Open clicked item if it wasn't already open
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+    </script>
+</body>
+
+</html>
